@@ -1,0 +1,9 @@
+Email,Label
+"Verify your bank account immediately by clicking this link",Phishing
+"Your Amazon order has been shipped successfully",Safe
+"Reset your password now to avoid account suspension",Phishing
+"Meeting scheduled for tomorrow at 10 AM",Safe
+"Click here to claim your prize",Phishing
+"Project discussion at 2 PM",Safe
+"Urgent! Update your account details",Phishing
+"Happy Birthday! Have a great day",Safe
